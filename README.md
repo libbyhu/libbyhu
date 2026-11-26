@@ -17,7 +17,7 @@ In Katana and Nuke, every shot is a chain of nodes passing data step by step. Wr
 - **[Portfolio site](https://irischiu.vercel.app/en)**: Next.js, TypeScript, Supabase
 
 ### 🛠 Tools
-**Code**
+**Code**<br>
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -28,13 +28,13 @@ In Katana and Nuke, every shot is a chain of nodes passing data step by step. Wr
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-**Lighting & Compositing**
+**Lighting & Compositing**<br>
 ![Katana](https://img.shields.io/badge/Katana-333333)
 ![Nuke](https://img.shields.io/badge/Nuke-FFC600?logoColor=black)
 ![Maya](https://img.shields.io/badge/Maya-37A5CC)
 ![Arnold](https://img.shields.io/badge/Arnold-555555)
 
-**Design**
+**Design**<br>
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?logo=adobephotoshop&logoColor=white)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?logo=adobeillustrator&logoColor=white)
 ![Procreate](https://img.shields.io/badge/Procreate-000000)
