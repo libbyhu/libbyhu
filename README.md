@@ -5,7 +5,8 @@
 I studied film, trained in CG lighting and compositing, and now build web apps with Java, Spring Boot, and React.
 In Katana and Nuke, every shot is a chain of nodes passing data step by step. Writing code feels like the same way of thinking, just in a different tool.
 
-📍 Open to junior full-stack and backend roles.
+📍 Open to junior full-stack and backend roles  
+Taiwan · US (authorized to work) · Montréal (sponsorship required)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1b1816?style=for-the-badge&logo=vercel&logoColor=white)](https://irischiu.vercel.app/en)
 [![Creative Work](https://img.shields.io/badge/Creative_Work-cc6e55?style=for-the-badge&logo=vimeo&logoColor=white)](https://irischiu.vercel.app/en/creative)
