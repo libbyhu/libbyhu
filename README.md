@@ -19,7 +19,7 @@ A personal library for books, films, series, and anime, with a bilingual (ZH/EN)
 Spring Boot 3 (Java 21) REST API with JWT auth, Next.js 16 + React 19, PostgreSQL on Neon.
 Containerized with Docker. GitHub Actions runs tests and builds on every PR before deploying to Railway and Vercel.
 
-**[smart-order](https://github.com/harry-wann/smart-order)** · team of 5 · [my pull requests](https://github.com/harry-wann/smart-order/pulls?q=is%3Apr+author%3Alibbyhu)  
+**[smart-order](https://github.com/libbyhu/smart-order)** · team of 5 · [my pull requests](https://github.com/harry-wann/smart-order/pulls?q=is%3Apr+author%3Alibbyhu)  
 Hotpot restaurant ordering and reservation system. Owned table status, walk-in seating, and the waitlist end to end: React screens, Spring Boot REST API, MySQL, and real-time updates over WebSocket.
 
 **[vfx-shot-manager](https://github.com/libbyhu/vfx-shot-manager)** · *in progress*  
